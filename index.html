@@ -1,80 +1,49 @@
 <!doctype html>
-<html class="light" lang="zh-CN">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f6fbff">
-<title>杨睿 · Rui Yang | AI 应用与影像创作</title>
-<meta name="description" content="杨睿的个人创作站，收录 AI 应用、个人工具、影像试拍与开发笔记。">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>杨睿 · 个人主页</title>
+<meta name="description" content="我在哈工大读研，做 AI 智能体，也用 AI 拍短片。这里收录了我的项目、笔记和影像。">
+<link rel="canonical" href="https://deepcloud-yangrui.github.io/">
+<meta property="og:title" content="杨睿 · 个人主页">
+<meta property="og:image" content="https://deepcloud-yangrui.github.io/media/summer.webp">
+<meta property="og:description" content="我在哈工大读研，做 AI 智能体，也用 AI 拍短片。这里收录了我的项目、笔记和影像。">
 <link rel="icon" href="media/comet.svg">
-<link rel="stylesheet" href="magazine.css">
-<script defer src="stories.js"></script>
-<script defer src="magazine.js"></script>
+<link rel="stylesheet" href="paper.css">
+<script type="application/json" id="catalog">[["Codex 会话关系图","项目","https://github.com/DeepCloud-Yangrui/codex-project-session-monitor"],["H3 视频工作流","项目","https://github.com/DeepCloud-Yangrui/codex-minimaxh3-workflow"],["Docker 排查助手","项目","docker.html"],["离线日程提醒","项目","https://github.com/DeepCloud-Yangrui/RemindME"],["睿算","项目","https://github.com/DeepCloud-Yangrui/DeepCloud-Oracle"],["幻灯片编辑器","项目","https://github.com/DeepCloud-Yangrui/DeepCloude-html-slide-editor"],["几个会话同时开着，谁在等谁？","笔记","sessions.html","开发工具"],["同一个镜头拍了两版，我怎么选？","笔记","takes.html","影像创作"],["Docker 排查助手为什么要保存原文片段？","笔记","docker.html","文档检索"],["每周跑三次，怎么只取消今天的提醒？","笔记","reminders.html","安卓开发"],["同一个输入，怎样让符号结果可以复现？","笔记","oracle.html","模型应用"],["武家坡 · 彩楼抛球","影像","ball.html"],["花阶遇火","影像","blossoms.html"],["焚图与合门","影像","map.html"]]</script>
+<script defer src="reader.js"></script>
 </head>
 <body>
-<svg style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.17c-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.18 1.77 1.18 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.64 1.58.24 2.76.12 3.05a4.46 4.46 0 0 1 1.19 3.1c0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.19c0 .31.21.67.79.56A11.5 11.5 0 0 0 12 .7Z"/></symbol>
-<symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9.2 9.2 0 0 1 11 3a9.2 9.2 0 1 0 10 10Z"/></symbol>
-<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
-<symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
-<symbol viewBox="0 0 24 24" id="search"><circle cx="10.5" cy="10.5" r="7.25"/><path d="m16 16 5 5"/></symbol>
-<symbol viewBox="0 0 24 24" id="squares"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></symbol>
-<symbol viewBox="0 0 24 24" id="back"><path d="m15 5-7 7 7 7"/></symbol>
-<symbol viewBox="0 0 24 24" id="bars"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
-<symbol viewBox="0 0 24 24" id="play"><path d="M6 4v16l14-8z" fill="currentColor"/></symbol>
-<symbol viewBox="0 0 24 24" id="code"><path d="m7 7-5 5 5 5m10 0 5-5-5-5m-4-3-3 16"/></symbol>
-<symbol viewBox="0 0 24 24" id="film"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m16 10 6-4v12l-6-4"/></symbol>
-<symbol viewBox="0 0 24 24" id="book"><path d="M4 19V5q0-2 2-2h14v18H6a2 2 0 0 1 0-4h14M9 8h6"/></symbol>
-<symbol viewBox="0 0 24 24" id="person"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></symbol>
-</svg>
-<header><div class="wrap bar">
-<a class="brand" href="#home"><img src="media/comet.svg" width="43" alt="">Rui Yang</a>
-<nav id="nav">
-<a href="#home" data-en="Home">首页</a>
-<a href="#works" data-type="p" data-en="Projects">项目作品</a>
-<a href="#works" data-type="v" data-en="Films">影像馆</a>
-<a href="#notes" data-en="Notes">技术笔记</a>
-<a href="#about" data-en="About">关于我</a>
-</nav>
-<div class="tools">
-<button id="find"><svg><use href="#search"/></svg></button>
-<i></i><button id="language">EN</button><button id="theme"><svg><use href="#moon"/></svg></button>
-<button id="menu" aria-expanded="false" aria-controls="nav"><svg><use href="#bars"/></svg></button>
-</div></div></header>
-<main>
-<section id="home" aria-roledescription="carousel">
-<div class="art"><div class="sky"></div><div class="containerArt"></div><div class="filmArt"></div></div>
-<div class="wrap front">
-<div id="lead" aria-live="polite"></div>
-<div class="carousel"><div id="marks"></div>
-<div class="arrows"><button id="prev"><svg><use href="#back"/></svg></button><button id="next"><svg><use href="#back"/></svg></button></div>
-</div></div>
+<main class="page" id="home">
+<div class="writing">
+<header><h1><a href="https://github.com/DeepCloud-Yangrui" aria-label="杨睿的 GitHub 主页"><span>@</span>杨睿</a></h1></header>
+<section id="about">
+<div class="line"><h2>关于我</h2><div class="switch" role="group" aria-label="介绍长短"><button aria-pressed="true" aria-controls="brief">简短</button><button aria-pressed="false" aria-controls="long">详细</button></div></div>
+<div id="brief"><p>我叫杨睿，在哈工大读研，喜欢给自己写小工具。最近在做 AI 智能体，也在琢磨怎么把几个同时运行的 <a href="sessions.html">Codex 会话</a>画在一张图上。</p>
+<p>写代码之外，我还用 AI 拍短片。有时候为了选出一个自然的回头，会把<a href="takes.html">两版镜头</a>并排放，一帧一帧地看。</p></div><div id="long" hidden><p>你好，我是杨睿，在哈尔滨工业大学读研。我的不少项目都起于一件自己嫌麻烦的小事。</p>
+<p>同时开着几个 Codex 会话时，我常常要来回切窗口，才弄清哪个任务在等另一个。于是我做了张<a href="sessions.html">会话关系图</a>，也能看到哪些会话动过同一份文件。</p>
+<p>写 <a href="docker.html">DockMate</a> 时，我最在意的问题是，如果助手说要检查端口映射，我能不能点开这条建议，直接看到它参考的那一段 Docker 文档？</p>
+<p>我也在试着用 AI 拍短片。比如<a href="ball.html">《武家坡》</a>里，一颗绣球落下，镜头就要把观众的目光从楼上带到楼下。为了看清哪一版的反应更自然，我会先把拍法藏起来，再把两段画面放在一起看。</p>
+<p>我把做过的工具放在 <a href="https://github.com/DeepCloud-Yangrui">GitHub</a> 上，也在这里记下做这些选择的理由。</p></div>
 </section>
-<section id="works" class="wrap section">
-<div class="head"><h2 data-en="Selected work">精选作品</h2>
-<div class="filters">
-<button data-type="all" data-en="All">全部</button><button data-type="p" data-en="Projects">开发项目</button><button data-type="v" data-en="AI films">AI 影像</button>
-</div></div>
-<div id="grid"></div>
-</section>
-<div class="wrap lower">
-<section id="notes" class="section"><h2 data-en="Engineering notes">技术笔记</h2><div id="stories"></div></section>
-<section id="news" class="section"><h2 data-en="Studio updates">个人动态</h2><div id="updates"></div></section>
+<section id="works"><h2>项目</h2>
+<ul><li><a href="https://github.com/DeepCloud-Yangrui/codex-project-session-monitor">Codex 会话关系图</a></li><li><a href="https://github.com/DeepCloud-Yangrui/codex-minimaxh3-workflow">H3 视频工作流</a></li><li><a href="docker.html">Docker 排查助手</a></li><li><a href="https://github.com/DeepCloud-Yangrui/RemindME">离线日程提醒</a></li><li><a href="https://github.com/DeepCloud-Yangrui/DeepCloud-Oracle">睿算</a></li><li><a href="https://github.com/DeepCloud-Yangrui/DeepCloude-html-slide-editor">幻灯片编辑器</a></li></ul></section>
+<section id="notes"><h2>笔记</h2>
+<a class="row" href="sessions.html"><span>几个会话同时开着，谁在等谁？</span><small>开发工具</small></a><a class="row" href="takes.html"><span>同一个镜头拍了两版，我怎么选？</span><small>影像创作</small></a><a class="row" href="docker.html"><span>Docker 排查助手为什么要保存原文片段？</span><small>文档检索</small></a><a class="row" href="reminders.html"><span>每周跑三次，怎么只取消今天的提醒？</span><small>安卓开发</small></a><a class="row" href="oracle.html"><span>同一个输入，怎样让符号结果可以复现？</span><small>模型应用</small></a></section>
+<section id="films"><h2>影像</h2>
+<a class="row film" href="blossoms.html"><img width="82" height="50" loading="lazy" src="media/shot1.jpg" alt=""><span>花阶遇火</span><small>6.5 秒</small></a><a class="row film" href="ball.html"><img width="82" height="50" loading="lazy" src="media/shot0.jpg" alt=""><span>武家坡 · 彩楼抛球</span><small>5 秒</small></a><a class="row film" href="map.html"><img width="82" height="50" loading="lazy" src="media/shot2.jpg" alt=""><span>焚图与合门</span><small>7 秒</small></a></section>
+<footer><a href="https://github.com/DeepCloud-Yangrui">GitHub</a> <a href="#home">回到顶部 ↑</a></footer>
 </div>
-<section class="wrap section" id="about">
-<h2 data-en="About me">关于我</h2>
-<p data-en="I’m Rui Yang. I use Python and TypeScript to build AI apps and everyday tools. In DockMate, I’m exploring how readers can check the sources behind an answer.">我是杨睿，用 Python 和 TypeScript 做 AI 应用和日常工具。做 DockMate 时，我关心的是，读者怎么知道一条建议来自哪段文档？</p>
-<p data-en="I also work with AI video. My screen tests explore how a cut, a glance or a moving prop can connect two shots.">写代码之外，我也在尝试用 AI 讲故事。影像馆里收录了一些试拍，记录我怎样用一个眼神、一件道具或一次转场，把两个镜头连起来。</p>
-<a class="link" href="https://github.com/DeepCloud-Yangrui" target="_blank" rel="noopener"><svg><use href="#github"/></svg>@DeepCloud-Yangrui</a>
-</section>
+<aside><img src="media/summer.webp" alt="彗星划过晴空，列车穿过江畔花田" width="1024" height="1536" fetchpriority="high"><nav aria-label="站内导航">
+  <div class="tray glass"><a href="#home" data-section="home" aria-current="location"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 10 12 2.8 21 10v9a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2Z"/></svg>首页</a><a href="#works" data-section="works" ><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>项目</a><a href="#notes" data-section="notes" ><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 6Q8 3 2.5 5v14Q8 17 12 20q4-3 9.5-1V5Q16 3 12 6v14"/></svg>笔记</a><a href="#films" data-section="films" ><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="4"/><path d="m10 9 5 3-5 3Z" fill="currentColor"/></svg>影像</a></div>
+  <button class="glass search" aria-label="搜索本站" aria-haspopup="dialog" title="搜索（Ctrl + K）"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></svg></button>
+</nav>
+<dialog aria-label="搜索本站">
+  <form method="dialog"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="搜索项目、笔记和影像" aria-label="搜索关键词" autocomplete="off"><button aria-label="关闭搜索"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></form>
+  <div class="results"></div>
+</dialog></aside>
 </main>
-<footer class="wrap"><span id="copyright"></span><a href="#home" data-en="Back to top">回到顶部</a></footer>
-<dialog aria-labelledby="title"><button id="close"><svg><use href="#cross"/></svg></button><article></article></dialog>
-<template id="media">
-<video controls playsinline preload="metadata" poster="media/shot0.jpg" src="media/clip0.mp4"></video>
-<video controls playsinline preload="metadata" poster="media/shot1.jpg" src="media/clip1.mp4"></video>
-<video controls playsinline preload="metadata" poster="media/shot2.jpg" src="media/clip2.mp4"></video>
-</template>
+
 </body>
 </html>
-
