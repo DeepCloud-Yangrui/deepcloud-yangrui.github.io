@@ -1,0 +1,80 @@
+<!doctype html>
+<html class="light" lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6fbff">
+<title>杨睿 · Rui Yang | AI 应用与影像创作</title>
+<meta name="description" content="杨睿的个人创作站，收录 AI 应用、个人工具、影像试拍与开发笔记。">
+<link rel="icon" href="media/comet.svg">
+<link rel="stylesheet" href="magazine.css">
+<script defer src="stories.js"></script>
+<script defer src="magazine.js"></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.17c-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.18 1.77 1.18 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.64 1.58.24 2.76.12 3.05a4.46 4.46 0 0 1 1.19 3.1c0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.19c0 .31.21.67.79.56A11.5 11.5 0 0 0 12 .7Z"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9.2 9.2 0 0 1 11 3a9.2 9.2 0 1 0 10 10Z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol viewBox="0 0 24 24" id="search"><circle cx="10.5" cy="10.5" r="7.25"/><path d="m16 16 5 5"/></symbol>
+<symbol viewBox="0 0 24 24" id="squares"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></symbol>
+<symbol viewBox="0 0 24 24" id="back"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol viewBox="0 0 24 24" id="bars"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol viewBox="0 0 24 24" id="play"><path d="M6 4v16l14-8z" fill="currentColor"/></symbol>
+<symbol viewBox="0 0 24 24" id="code"><path d="m7 7-5 5 5 5m10 0 5-5-5-5m-4-3-3 16"/></symbol>
+<symbol viewBox="0 0 24 24" id="film"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m16 10 6-4v12l-6-4"/></symbol>
+<symbol viewBox="0 0 24 24" id="book"><path d="M4 19V5q0-2 2-2h14v18H6a2 2 0 0 1 0-4h14M9 8h6"/></symbol>
+<symbol viewBox="0 0 24 24" id="person"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><img src="media/comet.svg" width="43" alt="">Rui Yang</a>
+<nav id="nav">
+<a href="#home" data-en="Home">首页</a>
+<a href="#works" data-type="p" data-en="Projects">项目作品</a>
+<a href="#works" data-type="v" data-en="Films">影像馆</a>
+<a href="#notes" data-en="Notes">技术笔记</a>
+<a href="#about" data-en="About">关于我</a>
+</nav>
+<div class="tools">
+<button id="find"><svg><use href="#search"/></svg></button>
+<i></i><button id="language">EN</button><button id="theme"><svg><use href="#moon"/></svg></button>
+<button id="menu" aria-expanded="false" aria-controls="nav"><svg><use href="#bars"/></svg></button>
+</div></div></header>
+<main>
+<section id="home" aria-roledescription="carousel">
+<div class="art"><div class="sky"></div><div class="containerArt"></div><div class="filmArt"></div></div>
+<div class="wrap front">
+<div id="lead" aria-live="polite"></div>
+<div class="carousel"><div id="marks"></div>
+<div class="arrows"><button id="prev"><svg><use href="#back"/></svg></button><button id="next"><svg><use href="#back"/></svg></button></div>
+</div></div>
+</section>
+<section id="works" class="wrap section">
+<div class="head"><h2 data-en="Selected work">精选作品</h2>
+<div class="filters">
+<button data-type="all" data-en="All">全部</button><button data-type="p" data-en="Projects">开发项目</button><button data-type="v" data-en="AI films">AI 影像</button>
+</div></div>
+<div id="grid"></div>
+</section>
+<div class="wrap lower">
+<section id="notes" class="section"><h2 data-en="Engineering notes">技术笔记</h2><div id="stories"></div></section>
+<section id="news" class="section"><h2 data-en="Studio updates">个人动态</h2><div id="updates"></div></section>
+</div>
+<section class="wrap section" id="about">
+<h2 data-en="About me">关于我</h2>
+<p data-en="I’m Rui Yang. I use Python and TypeScript to build AI apps and everyday tools. In DockMate, I’m exploring how readers can check the sources behind an answer.">我是杨睿，用 Python 和 TypeScript 做 AI 应用和日常工具。做 DockMate 时，我关心的是，读者怎么知道一条建议来自哪段文档？</p>
+<p data-en="I also work with AI video. My screen tests explore how a cut, a glance or a moving prop can connect two shots.">写代码之外，我也在尝试用 AI 讲故事。影像馆里收录了一些试拍，记录我怎样用一个眼神、一件道具或一次转场，把两个镜头连起来。</p>
+<a class="link" href="https://github.com/DeepCloud-Yangrui" target="_blank" rel="noopener"><svg><use href="#github"/></svg>@DeepCloud-Yangrui</a>
+</section>
+</main>
+<footer class="wrap"><span id="copyright"></span><a href="#home" data-en="Back to top">回到顶部</a></footer>
+<dialog aria-labelledby="title"><button id="close"><svg><use href="#cross"/></svg></button><article></article></dialog>
+<template id="media">
+<video controls playsinline preload="metadata" poster="media/shot0.jpg" src="media/clip0.mp4"></video>
+<video controls playsinline preload="metadata" poster="media/shot1.jpg" src="media/clip1.mp4"></video>
+<video controls playsinline preload="metadata" poster="media/shot2.jpg" src="media/clip2.mp4"></video>
+</template>
+</body>
+</html>
+
